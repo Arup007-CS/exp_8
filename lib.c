@@ -6,5 +6,6 @@ int main()
 	printf("Book search module");
 	printf("Book issue funcationality");
 	printf("Book return funcationality");
+	printf("Log out");
 	returm 0;
 }
